@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Position Loyihasi</title>
+  <link rel="stylesheet" href="/uyga.css">
+</head>
+<body>
+
+  <header>
+    <h1>Position loyihasi</h1>
+    <button id="darkBtn">🌙 Dark mode</button>
+  </header>
+
+  <nav>
+    <a href="static.html">Static</a>
+    <a href="relative.html">Relative</a>
+    <a href="absolute.html">Absolute</a>
+    <a href="fixed.html">Fixed</a>
+  </nav>
+
+  <main>
+    <h2>Xush kelibsiz</h2>
+    <p>Har bir position uchun alohida sahifa yaratilgan.</p>
+
+    <button class="btn">Hover tugma</button>
+  </main>
+
+<script>
+  const btn = document.getElementById("darkBtn");
+
+  btn.onclick = () => {
+    document.body.classList.toggle("dark");
+  }
+</script>
+
+</body>
+</html>

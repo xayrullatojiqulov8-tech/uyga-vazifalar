@@ -1,0 +1,72 @@
+:root {
+  --bg: #ffffff;
+  --text: #000;
+  --primary: #4f46e5;
+}
+
+.dark {
+  --bg: #1a1a1a;
+  --text: #fff;
+  --primary: #22c55e;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: var(--primary);
+  color: white;
+}
+
+nav {
+  padding: 10px;
+  background: #ddd;
+}
+
+nav a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+main {
+  padding: 40px;
+}
+
+/* BEFORE & AFTER */
+.btn {
+  position: relative;
+  padding: 10px 20px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 100%;
+  background: black;
+  top: 0;
+  left: 0;
+  transition: 0.3s;
+}
+
+.btn:hover::before {
+  width: 100%;
+}
+
+.btn span {
+  position: relative;
+  z-index: 1;
+}
